@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# Local runtime state & private chats
+chats/
+settings.json
+*.log
+
+# Compiled launcher & large model weights
+*.exe
+*.gguf
+*.bin
+*.safetensors
